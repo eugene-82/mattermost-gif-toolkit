@@ -1,0 +1,8 @@
+.venv/
+input_gifs/
+output_gifs/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
